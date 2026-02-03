@@ -1,0 +1,120 @@
+.form-header {
+  background-color: #3651ee;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+  font-family: 'Comic Sans MS', sans-serif;
+  font-size: 1.8rem;
+  margin-bottom: 50px;
+}
+
+.predict-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 400px;
+}
+
+.predict-form select,
+.predict-form input,
+.predict-form button {
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.predict-form button {
+  background-color: #3651ee;
+  font-weight: bold;
+  padding: 15px 150px;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.predict-form button:hover {
+  background-color: #0f1b5e;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.form-row label {
+  width: 120px;
+  font-weight: bold;
+  text-align: right;
+  margin-right: 10px;
+}
+
+.form-row select,
+.form-row input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.prediction-results {
+  border: 2px solid #3651ee;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 0px;
+  background-color: #92a2ff;
+  width: 300px;
+}
+
+.prediction-results p {
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.result-label {
+  font-weight: bold;
+  color: #2b40b4;
+}
+
+.results-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-left: 60px;
+}
+
+.result-header {
+  color: #1a2b8b;    
+}
+
+.prediction-results {
+  border: 2px solid #3651ee;
+  border-radius: 10px;
+  padding: 15px 30px;
+  background-color: #e2e3ee;
+  width: 300px;
+  text-align: center;
+}
+
+.prediction-results p {
+  margin: 12px 0px;
+  padding: 0px 10px;
+  display: flex;
+  justify-content: space-between;
+  justify-content: center;
+}
+
+.result-label {
+  font-weight: bold;
+  color: #2c42be;
+}
+
+.predict-container {
+  display: flex;
+  flex-direction: row;       
+  justify-content: center;           
+}
