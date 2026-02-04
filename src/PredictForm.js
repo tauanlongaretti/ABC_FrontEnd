@@ -69,7 +69,7 @@ const PredictForm = ({ setSalesData, setRoiData }) => {
   // Fetches sales history when user selects an item
   useEffect(() => {
     if (!selectedItem) return;
-    const backendUrl = "http://localhost:5000";
+    const backendUrl = process.env.REACT_APP_API_URL;;
     axios
       .get(`${backendUrl}/api/sales/${selectedItem}`)
       .then((res) => {
@@ -98,7 +98,7 @@ const PredictForm = ({ setSalesData, setRoiData }) => {
     }
 
     // Sends the request to backend to predict ROI
-    const backendUrl = "http://localhost:5000";
+    const backendUrl = process.env.REACT_APP_API_URL;
     axios.post(`${backendUrl}/predict`, {
         item_name: selectedItem,
         sale_date: new Date().toISOString(),

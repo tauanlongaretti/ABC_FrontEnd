@@ -9,7 +9,7 @@ const AvailableItems = ({ onSelect }) => {
 
   // Gets the items from the backend when the component loads
   useEffect(() => {
-    const backendUrl = "http://localhost:5000";
+    const backendUrl = process.env.REACT_APP_API_URL;
     axios
       .get(`${backendUrl}/api/items`)
       .then((response) => {
